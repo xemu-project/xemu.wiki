@@ -55,4 +55,4 @@ sudo apt-get install -y libsdl2-dev libepoxy-dev libpixman-1-dev
 ```
 
 ### Testing
-For now (but not for long), xemu is compatible with the [XQEMU getting started guide](https://xqemu.com/getting-started/). Please read carefully and understand this guide. If you have questions, please consult the [XQEMU FAQ](https://xqemu.com/faq/).
+For now (but not for long), xemu is compatible with the [XQEMU getting started guide](https://xqemu.com/getting-started/). Please read carefully and understand this guide. If you have questions, please consult the [XQEMU FAQ](https://xqemu.com/faq/). If you have further questions, or just want to chat, head over to the [Discord server](https://discord.gg/ayyjsuM).
