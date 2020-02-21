@@ -48,9 +48,9 @@ pacman --needed --noconfirm -S git make \
 ```
 
 ### macOS
-At the moment, [macOS](https://brew.sh/) users will need to build from source. Binaries will be available soon.
+At the moment, macOS users will need to build from source. Binaries will be available soon.
 
-With the Homebrew package manager installed:
+With the [Homebrew package manager](https://brew.sh/) installed:
 
 ```bash
 brew update
