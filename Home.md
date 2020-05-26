@@ -8,7 +8,7 @@
 [![Download](https://img.shields.io/badge/Download-Windows-blue?logo=Windows)](https://github.com/mborgerson/xemu/releases/latest)
 [![Download](https://img.shields.io/badge/Download-macOS-blue?logo=Apple)](https://github.com/mborgerson/xemu/releases/latest)
 [![Download](https://img.shields.io/badge/Download-Ubuntu%20PPA-orange?logo=ubuntu)](https://launchpad.net/~mborgerson/+archive/ubuntu/xemu)
-[![Chat Badge](https://img.shields.io/badge/Chat-Discord-7289DA?logo=Discord)](https://discord.gg/ayyjsuM)
+[![Chat Badge](https://img.shields.io/badge/Chat-xemu%20Discord%20Server-7289DA?logo=Discord)](https://discord.gg/ayyjsuM)
 
 Welcome! **xemu** is an open-source, cross-platform application that emulates the hardware of the [original Xbox](https://en.wikipedia.org/wiki/Xbox_(console)) game console, allowing users to play their Xbox games on Windows, macOS, and Linux systems. This project is focused on making significant forward progress in terms of features, performance, stability, and user experience in Xbox emulation.
 
