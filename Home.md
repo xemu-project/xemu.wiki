@@ -47,7 +47,7 @@ Users are encouraged to help regularly test for regressions. I plan to release t
 
 [![Download](https://img.shields.io/badge/Download-Windows-blue?logo=Windows&logoColor=white)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-win-release.zip)
 
-The latest pre-built release version is recommended. Simply follow the download link to the Releases page, download the release for Windows, extract the archive, and launch xemuw.exe.
+The latest pre-built release version is recommended. Simply download the release for Windows, extract the archive, and launch xemuw.exe.
 
 Continue to [Getting Started](#getting-started).
 
@@ -71,7 +71,7 @@ pacman --needed --noconfirm -S git make \
 
 [![Download](https://img.shields.io/badge/Download-macOS-blue?logo=Apple&logoColor=white)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-macos-release.zip)
 
-The latest pre-built release version is recommended. Simply follow the download link to the Releases page, download the release for macOS, extract the archive, then you can drag the *xemu* app to your Applications folder.
+The latest pre-built release version is recommended. Simply download the release for macOS, extract the archive, then you run the application (optionally drag the *xemu* app to your Applications folder). Because the app is not signed, you will need to alt-click on the app and click <kbd>Open</kbd> on first launch.
 
 Continue to [Getting Started](#getting-started).
 
