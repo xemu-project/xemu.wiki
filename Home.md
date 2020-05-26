@@ -71,7 +71,7 @@ pacman --needed --noconfirm -S git make \
 
 [![Download](https://img.shields.io/badge/Download-macOS-blue?logo=Apple&logoColor=white)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-macos-release.zip)
 
-The latest pre-built release version is recommended. Simply download the release for macOS, extract the archive, then you run the application (optionally drag the *xemu* app to your Applications folder). Because the app is not signed, you will need to alt-click on the app and click <kbd>Open</kbd> on first launch.
+The latest pre-built release version is recommended. Simply download the release for macOS, extract the archive, then run the application (optionally drag the *xemu* app to your Applications folder). Because the app is not signed, you will need to alt-click on the app and click <kbd>Open</kbd> on first launch.
 
 Continue to [Getting Started](#getting-started).
 
