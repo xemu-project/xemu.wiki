@@ -15,7 +15,7 @@ Welcome! **xemu** is an open-source, cross-platform application that emulates th
 ## Jump to your platform
 * [Windows](#windows)
 * [macOS](#macos)
-* [Linux](#linux-debianubuntu)
+* [Linux](#linux-ubuntu)
 
 Introduction
 ------------
@@ -84,7 +84,7 @@ brew install glib pixman sdl2 libepoxy coreutils pkg-config dylibbundler
 ./build.sh
 ```
 
-### Linux (Debian/Ubuntu)
+### Linux (Ubuntu)
 
 [![Download](https://img.shields.io/badge/Download-Ubuntu%20PPA-orange?logo=ubuntu)](https://launchpad.net/~mborgerson/+archive/ubuntu/xemu)
 
