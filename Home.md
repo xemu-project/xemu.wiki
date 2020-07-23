@@ -96,7 +96,7 @@ Users running recent versions of Ubuntu (18.04 and newer) are recommended to ins
 
 ```bash
 sudo add-apt-repository ppa:mborgerson/xemu
-sudo apt-get update
+sudo apt update
 sudo apt install xemu
 ```
 
