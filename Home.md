@@ -45,7 +45,7 @@ Along the way, I plan to catalog and demonstrate reasonably often, which include
 
 Download
 --------
-Users are encouraged to help regularly test for regressions. I plan to release the compatibility system soon where reports and videos can be shared documenting progress. In the mean time, feel free to report issues in the Discord server linked at the top of this page.
+Downloads are available for Windows, macOS, and Ubuntu. Please see below for how to get started. If you have questions, join the Discord server above!
 
 ### Windows
 
