@@ -160,7 +160,7 @@ You have options:
 
 You can use a pre-built 8G Xbox HDD image, free of any copyrighted content, and
 only containing a dummy dashboard. [You can download this image from
-here!](https://github.com/xqemu/xqemu-hdd-image/releases)
+here!](https://github.com/mborgerson/xemu-hdd-image/releases/latest/download/xbox_hdd.qcow2.zip)
 
 **Note:** By design, this particular drive image does not contain the official Xbox
 dashboard, but instead contains only a dummy dashboard. Because of this, you
