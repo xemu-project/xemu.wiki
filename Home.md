@@ -111,7 +111,7 @@ If you are not using Ubuntu, or would prefer to build from source, you can do so
 
 ```bash
 sudo apt update
-sudo apt install libsdl2-dev libepoxy-dev libpixman-1-dev libgtk-3-dev
+sudo apt install libsdl2-dev libepoxy-dev libpixman-1-dev libgtk-3-dev libssl-dev
 ./build.sh
 ```
 
