@@ -199,7 +199,7 @@ You can create an iso image using [extract-xiso](https://github.com/XboxDev/extr
 
 I've found an issue, what do I do?
 ----------------------------------
-Great! Please do not file any GitHub issues at the moment, as I need to create the issue templates before hand. Instead, come chat on the Discord server linked at the top and we can do an early diagnosis of the issue. If necessary, we can catalog the issue for further exploration.
+Come chat on the Discord server linked at the top and we can do an early diagnosis of the issue. If necessary, we can catalog the issue for further exploration.
 
 ---
 <a href="#content-top">Return to Top</a>
