@@ -1,7 +1,7 @@
 <a id="content-top"></a>
 
 <!-- <img src=https://i.imgur.com/lf2KlyN.png height=200 /> -->
-<img src=https://i.imgur.com/3bztvmH.png />
+<img src=https://i.imgur.com/7P0wvEh.png />
 <br /><br />
 
 [![Build Status](https://github.com/mborgerson/xemu/workflows/Build/badge.svg?branch=master)](https://github.com/mborgerson/xemu/actions?query=branch%3Amaster)
