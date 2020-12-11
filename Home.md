@@ -147,11 +147,10 @@ with `0x02 0xEE`.
 
 #### Flash ROM Image (aka BIOS/Kernel)
 
-Xbox 1.0 compatible BIOS (cromwell, 4034, 4036, ...). You can use a retail
-or debug image. Just like a real Xbox, running an unmodified retail BIOS will
+Xbox compatible BIOS. Just like a real Xbox, running an unmodified retail BIOS will
 not allow booting unofficial software.
 
-People have reported most success using the modified "COMPLEX 4627" BIOS (retail version).
+People have reported most success using the modified retail "COMPLEX 4627" BIOS.
 
 #### Hard Disk Drive Image
 
