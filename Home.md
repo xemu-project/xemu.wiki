@@ -24,7 +24,7 @@ Get the latest updates and chat with other users on the [xemu Discord Server](ht
 
 Introduction
 ------------
-This project is an active fork of the [XQEMU](https://xqemu.com) project, which is based on the very popular and highly actively maintained [QEMU](https://www.qemu.org/) full system emulator project.
+This project is a continuation of the [XQEMU](https://xqemu.com) project, which is based on the excellent [QEMU](https://www.qemu.org/) full system emulator project.
 
 ```diff
 - Disclaimer ------------------------------------------------------------------
@@ -38,11 +38,6 @@ kind. Developers work with legal backups of their own physical media and
 encourage all users to do the same. Piracy is not tolerated on any communication
 channel.
 ```
-
-### What's to come?
-Lots of great things. If you've subscribed to my [YouTube channel](https://www.youtube.com/playlist?list=PLBRxCmSa5Ob1m8XsJMkRQrAQu0RUxa4PF), you will have seen the experimental work I've done already in this area on the XQEMU project, much of which has not yet been released. That work and more is going to be made more stable in the coming months and will be integrated into this project.
-
-Along the way, I plan to catalog and demonstrate reasonably often, which includes posting more demo videos on YouTube of stuff you can try for yourself. I also look forward to seeing your videos of testing things out so we can hunt bugs together.
 
 Download
 --------
