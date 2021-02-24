@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- <img src=https://i.imgur.com/lf2KlyN.png height=200 /> -->
-<img src=https://i.imgur.com/7P0wvEh.png />
+[<img src=https://i.imgur.com/7P0wvEh.png />](https://xemu.app)
 <br /><br />
 
 [![Download](https://img.shields.io/badge/Download-Windows-blue?logo=Windows)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-win-release.zip)
