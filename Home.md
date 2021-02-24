@@ -31,7 +31,6 @@ This project does not exist to endorse or promote copyright infringement of any
 kind. Developers work with legal backups of their own physical media and
 encourage all users to do the same. Piracy is not tolerated on any communication
 channel.
----------------------------------- DISCLAIMER ----------------------------------
 ```
 
 ## Jump to your platform
