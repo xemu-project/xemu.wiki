@@ -178,7 +178,7 @@ file can be used as-is with xemu.
 ##### Option 3: Build a new HDD image from scratch
 
 You can also create an Xbox hard-disk image using XboxHDM. Directions on how
-to do this [can be found here](https://github.com/xqemu/xqemu-hdd-image).
+to do this [can be found here](https://github.com/mborgerson/xemu-hdd-image).
 
 #### Game Disc Images
 
