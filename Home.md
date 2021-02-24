@@ -22,8 +22,7 @@ This project is focused on making significant forward progress in terms of featu
 Get the latest updates and chat with other users on the [xemu Discord Server](https://discord.gg/ayyjsuM)!
 
 ```diff
-- DISCLAIMER ------------------------------------------------------------------
-
+---------------------------------- DISCLAIMER ----------------------------------
 This project is for educational purposes only, with the goal of researching and
 understanding the inner-workings of the original Xbox and its games, and then
 building a platform to play those legally purchased games.
@@ -32,6 +31,7 @@ This project does not exist to endorse or promote copyright infringement of any
 kind. Developers work with legal backups of their own physical media and
 encourage all users to do the same. Piracy is not tolerated on any communication
 channel.
+---------------------------------- DISCLAIMER ----------------------------------
 ```
 
 ## Jump to your platform
