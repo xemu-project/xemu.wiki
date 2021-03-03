@@ -73,6 +73,8 @@ cd xemu
 
 [![Download](https://img.shields.io/badge/Download-macOS-blue?logo=Apple&logoColor=white)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-macos-release.zip)
 
+**Note:** The above download is for x86-based macOS only. Apple M1 support is coming soon.
+
 The latest pre-built release version is recommended. Simply download the release for macOS, extract the archive, then run the application (optionally drag the *xemu* app to your Applications folder). Because the app is not signed, you will need to right-click, or hold the <kbd>control</kbd> key and click, on the app and in the context menu that appears select <kbd>Open</kbd> on first launch.
 
 Continue to [Getting Started](#getting-started).
