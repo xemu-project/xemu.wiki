@@ -16,7 +16,7 @@ docker run --rm -v $PWD/xemu:/xemu -w /xemu \
     ./build.sh -p win64-cross
 
 # Run
-./xemu/dist/xemuw.exe
+./xemu/dist/xemu.exe
 ```
 
 ## macOS
