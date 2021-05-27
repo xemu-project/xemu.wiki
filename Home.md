@@ -52,7 +52,7 @@ Downloads are available for Windows, macOS, and Ubuntu. Please see below for how
 
 [![Download](https://img.shields.io/badge/Download-Windows-blue?logo=Windows&logoColor=white)](https://github.com/mborgerson/xemu/releases/latest/download/xemu-win-release.zip)
 
-The latest pre-built release version is recommended. Simply download the release for Windows, extract the archive, and launch xemuw.exe.
+The latest pre-built release version is recommended. Simply download the release for Windows, extract the archive, and launch xemu.exe.
 
 Continue to [Getting Started](#getting-started).
 
