@@ -80,6 +80,8 @@ sudo apt install xemu
 
 You can now launch xemu through your typical launcher, or by typing `xemu` at the command line.
 
+Users running different distributions are currently recommended to [build from source](https://github.com/mborgerson/xemu/wiki/Building-from-Source#linux).
+
 Continue to [Getting Started](#getting-started).
 
 ---
