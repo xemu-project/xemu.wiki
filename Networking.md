@@ -1,8 +1,8 @@
 Networking Options
 ------------------
-xemu emulates the Xbox network controller (nvnet), and being built on top of
+xemu emulates the Xbox network controller, and being built on top of
 QEMU's robust networking support infrastructure, provides a flexible array of
-advanced network configuration options. There are two network backends exposed
+advanced network configuration options. There are three network backends exposed
 in the Network configuration window for xemu:
 
 - **NAT**: In this networking mode, a full TCP/IP stack is running within
