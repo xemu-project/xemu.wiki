@@ -72,7 +72,7 @@ or write files on the virtual hard disk.
 In xemu, open the Network window by navigating to
 <kbd>Machine</kbd>&rarr;<kbd>Network</kbd>. If networking is currently
 enabled, click <kbd>Disable</kbd>. From the "Attached To" combo box, select
-"User (NAT)", then click <kbd>Enable</kbd>.
+"NAT", then click <kbd>Enable</kbd>.
 
 #### Step 2: Forward port 21
 
