@@ -15,8 +15,9 @@ in the Network configuration window for xemu:
   is useful for quickly setting up a virtual LAN.
 - **Bridged Adapter**: In this networking mode, the emulated NIC is bridged
   to one of the network interfaces on your machine. This means that all traffic
-  sent/received by xemu will be sent directly to this network interface. With
-  this mode you can easily set up a System Link session with a real Xbox by
+  sent from the emulated network controller will be forwarded to your selected
+  network interface, and xemu can receive traffic incoming on this interface.
+  With this mode you can easily set up a System Link session with a real Xbox by
   just connecting the Xbox to your computer with an Ethernet cable.
   Additionally, this mode can be used to connect with tunneling services.
 
